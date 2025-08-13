@@ -1,0 +1,39 @@
+body{
+    background-image: url(food1.webp);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+form{
+    border: solid 1px rgb(48, 42, 42);
+    width: 300px;
+    padding: 40px;
+    margin-left: 400px;
+    margin-bottom: 30px;
+    padding-left: 10px;
+}
+h1,label,p{
+    color: rgb(40, 37, 33);
+
+}
+
+input{
+    height: 20px;
+    width: 250px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    
+}
+button{
+    height: 50px;
+    width: 80px;
+    border-radius: 10px;
+    background-color: rgb(160, 127, 74);
+    color: rgb(18, 12, 15);
+    font-size: 20px;
+    font-weight: bold;
+}
+button:hover{
+    background-color: rgb(135, 80, 115);
+    
+}
